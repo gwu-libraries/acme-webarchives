@@ -1,5 +1,5 @@
-- title: "PyGIS"
-  description: "Open Source Spatial Programming & Remote Sensing"
+- title: "PyGIS : Open Source Spatial Programming & Remote Sensing"
+  description: "The globe is now digital. Everything from monitoring deforestation, predicting wildfires, to training autonomous vehicles and tracking uprisings on social media requires you to understand how to leverage location data. This book will introduce you to the methods required for spatial programming."
   date: "2023"
   authors:
     - "Michael Manne"
@@ -10,28 +10,8 @@
     sourceUrl: "assets/pubs/pygis/pygis.warc"
     url: "https://pygis.io/docs/a_intro.html"
 
-- title: "Test2"
-  description: "testing sort order"
-  authors:
-    - "Dalton"
-  date: "2025"
-  savings: "23,222"
-  embed:
-    sourceUrl: "assets/pubs/test/tweet-example.wacz"
-    url: "https://oembed.link/https://twitter.com/webrecorder_io/status/1565881026215219200"
-
-- title: "Applied Categorical Data Analysis"
-  description: "An open textbook in Applied Categorical Data Analysis for the course of similar name, PUBH 6865."
-  date: "2023"
-  authors:
-    - "Juan H Klopper (MD)"
-    - "Do Hee Lee (MPH)"
-  embed:
-    sourceUrl: "assets/pubs/acda/acda.warc"
-    url: "https://blogs.gwu.edu/juanklopper/educational-resources/applied-categorical-data-analysis/"
-
-- title: "Screening Shakespeare : a film course / by Alexa Alice Joubin"
-  description: "An open-access web-based textbook, writen and designed by Alexa Alice Joubin based on her original research. Introduces students to key concepts of film studies and film theory within the context of adaptions of Shakespeare's play....testing very long descriptions...Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit....."
+- title: "Screening Shakespeare : a film course"
+  description: "An open-access web-based textbook, writen and designed by Alexa Alice Joubin based on her original research. Introduces students to key concepts of film studies and film theory within the context of adaptions of Shakespeare's play."
   date: "2024"
   authors:
     - "Alexa Alice Joubin"
@@ -39,3 +19,11 @@
     sourceUrl: "assets/pubs/screen_shakespeare/screen_shakespeare.wacz"
     url: "https://screenshakespeare.org/"
 
+- title: "Introduction to Critical Theory"
+  description: "This OER covers theories that help us understand artificial intelligence (AI), race, gender, sexuality, and disability, with a focus on phenomena that are most relevant to our contemporary social life."
+  date: "2024"
+  authors:
+    - "Alexa Alice Joubin"
+  embed:
+    sourceUrl: "assets/pubs/criticaltheory/critical_theory.wacz"
+    url: "https://criticaltheory.info/"
